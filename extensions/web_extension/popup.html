@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Doom Scroller Curator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Doom Scroller</h1>
+    <span id="modeBadge" class="badge">DRY-RUN</span>
+  </div>
+
+  <div class="search-row">
+    <input id="searchInput" type="text" placeholder="Search TikTok first (e.g. kfashion lookbook)">
+    <button id="searchStartBtn" class="primary">Search &amp; Start</button>
+  </div>
+
+  <div class="row">
+    <button id="startBtn">Start Here</button>
+    <button id="stopBtn" class="danger">Stop</button>
+  </div>
+
+  <div class="stats" id="statsBox">Seen: 0 | Match: 0 | Saved: 0 | Skip: 0</div>
+
+  <label class="toggle">
+    <input type="checkbox" id="dryRunToggle" checked>
+    <span>Dry-Run Mode (safe, no auto-click)</span>
+  </label>
+
+  <label class="toggle">
+    <input type="checkbox" id="autoScrollToggle" checked>
+    <span>Auto-Scroll Feed</span>
+  </label>
+
+  <div class="row">
+    <button id="exportJsonBtn">Export JSON</button>
+    <button id="exportCsvBtn">Export CSV</button>
+  </div>
+
+  <div class="row">
+    <button id="resetStatsBtn">Reset Stats</button>
+    <button id="openOptionsBtn">Options</button>
+  </div>
+
+  <div id="feedback" class="feedback"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+#ds-overlay {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 2147483000;
+  width: 268px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(13, 17, 23, 0.94);
+  color: #e6edf3;
+  border: 1px solid rgba(88, 166, 255, 0.35);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+#ds-overlay .ds-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+#ds-overlay .ds-pill {
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  background: #1f6feb33;
+  color: #79c0ff;
+}
+
+#ds-overlay .ds-pill.live {
+  background: #da363333;
+  color: #ff7b72;
+}
+
+#ds-overlay .ds-pill.warn {
+  background: #d2992244;
+  color: #f2cc60;
+}
+
+#ds-overlay .ds-status {
+  margin-bottom: 8px;
+  color: #c9d1d9;
+  min-height: 32px;
+  word-break: break-word;
+}
+
+#ds-overlay .ds-metrics {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: #161b22;
+  margin-bottom: 8px;
+  color: #8b949e;
+  font-size: 11px;
+}
+
+#ds-overlay .ds-actions {
+  display: flex;
+  gap: 6px;
+}
+
+#ds-overlay button {
+  flex: 1;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 6px 8px;
+  background: #21262d;
+  color: #e6edf3;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+#ds-overlay button.primary {
+  background: #238636;
+  border-color: #2ea043;
+}
+
+#ds-overlay button.danger {
+  background: #b62324;
+  border-color: #da3633;
+}
+
+.ds-match-highlight {
+  outline: 3px solid #2ea043 !important;
+  outline-offset: -3px !important;
+}

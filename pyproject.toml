@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doomscroller"
+version = "0.1.0"
+description = "Safe, local-first AI doom scroller curator with Android ADB and Chrome MV3 Web Extension support."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=6.0"]
+vision = [
+    "pillow>=10.0",
+    "torch>=2.2",
+    "open-clip-torch>=2.24",
+]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+doomscroller = "doomscroller.adapters.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

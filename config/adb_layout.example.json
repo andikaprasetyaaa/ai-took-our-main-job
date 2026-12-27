@@ -1,0 +1,27 @@
+{
+  "tiktok_packages": [
+    "com.zhiliaoapp.musically",
+    "com.ss.android.ugc.trill"
+  ],
+  "fallback_ratios": {
+    "swipe_start": [0.50, 0.78],
+    "swipe_end": [0.50, 0.22],
+    "like_button": [0.92, 0.58],
+    "save_button": [0.92, 0.73],
+    "share_button": [0.92, 0.82],
+    "search_button": [0.91, 0.08],
+    "first_search_result": [0.27, 0.34]
+  },
+  "search_content_desc_keywords": ["search", "cari"],
+  "search_resource_id_hints": ["search_btn", "search_icon", "iv_search", "et_search", "search_input"],
+  "videos_tab_keywords": ["videos", "video"],
+  "like_content_desc_keywords": ["like", "suka", "digg"],
+  "save_content_desc_keywords": ["favorite", "bookmark", "add to favorites", "simpan", "favorit"],
+  "share_content_desc_keywords": ["share", "bagikan"],
+  "caption_resource_id_hints": ["desc", "caption", "title"],
+  "creator_resource_id_hints": ["author", "username", "title", "user_name"],
+  "like_resource_id_hints": ["like", "digg"],
+  "save_resource_id_hints": ["favorite", "collect", "bookmark"],
+  "swipe_duration_ms_range": [260, 460],
+  "tap_jitter_px": 6
+}

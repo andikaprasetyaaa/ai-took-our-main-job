@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" bounds="[0,0][1080,2400]">
+    <node index="1" text="Verify to continue" resource-id="com.zhiliaoapp.musically:id/captcha_title" class="android.widget.TextView" content-desc="" bounds="[120,700][960,780]" />
+    <node index="2" text="Slide to complete the puzzle" resource-id="com.zhiliaoapp.musically:id/captcha_desc" class="android.widget.TextView" content-desc="" bounds="[120,800][960,860]" />
+  </node>
+</hierarchy>

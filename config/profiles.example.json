@@ -1,0 +1,107 @@
+{
+  "active_profile": "east_asia_lifestyle_aesthetic",
+  "profiles": {
+    "east_asia_lifestyle_aesthetic": {
+      "description": "Non-sensitive topic & aesthetic curation via search-first queries, hashtags, caption keywords, and optional CLIP visual topic prompts.",
+      "search_queries": [
+        "kfashion lookbook",
+        "tokyo street fashion",
+        "seoul cafe vlog",
+        "dance cover"
+      ],
+      "search_boost": 0.55,
+      "hashtags": [
+        "#kbeauty",
+        "#jfashion",
+        "#koreanstyle",
+        "#tokyo",
+        "#seoul",
+        "#ootd",
+        "#skincare",
+        "#streetfashion",
+        "#travelasia",
+        "#aestheticvlog"
+      ],
+      "keywords": [
+        "outfit",
+        "skincare",
+        "makeup tutorial",
+        "lookbook",
+        "cafe hopping",
+        "tokyo vlog",
+        "seoul vlog",
+        "grwm",
+        "streetwear",
+        "dance cover"
+      ],
+      "blocked_keywords": [
+        "giveaway scam",
+        "slot gacor",
+        "judi online",
+        "crypto pump",
+        "sponsored ad"
+      ],
+      "allowed_creators": [],
+      "blocked_creators": [],
+      "positive_visual_prompts": [
+        "street fashion outfit lookbook video",
+        "skincare beauty routine close up",
+        "aesthetic cafe lifestyle vlog",
+        "choreographed dance performance"
+      ],
+      "negative_visual_prompts": [
+        "text screenshot meme",
+        "product price catalog advertisement",
+        "video game livestream hud"
+      ],
+      "like_threshold": 0.55,
+      "save_threshold": 0.80,
+      "metadata_weight": 0.70,
+      "visual_weight": 0.30
+    },
+    "tech_and_ai": {
+      "description": "AI engineering, coding, robotics, and developer setup content.",
+      "search_queries": [
+        "python automation",
+        "ai agent demo",
+        "developer desk setup"
+      ],
+      "search_boost": 0.55,
+      "hashtags": [
+        "#ai",
+        "#coding",
+        "#python",
+        "#programming",
+        "#robotics",
+        "#desksetup",
+        "#devtools"
+      ],
+      "keywords": [
+        "tutorial",
+        "open source",
+        "machine learning",
+        "automation",
+        "github",
+        "benchmark"
+      ],
+      "blocked_keywords": [
+        "slot gacor",
+        "judi online"
+      ],
+      "allowed_creators": [],
+      "blocked_creators": [],
+      "positive_visual_prompts": [
+        "code editor on computer monitor",
+        "developer desk setup with keyboard",
+        "robot hardware demonstration"
+      ],
+      "negative_visual_prompts": [
+        "slot machine gambling screen"
+      ],
+      "like_threshold": 0.55,
+      "save_threshold": 0.80,
+      "metadata_weight": 0.70,
+      "visual_weight": 0.30
+    }
+  }
+}

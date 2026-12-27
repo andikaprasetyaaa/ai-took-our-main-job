@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.env
+data/logs/*
+data/saved/*
+data/captures/*
+!data/logs/.gitkeep
+!data/saved/.gitkeep
+!data/captures/.gitkeep
+dist/
+build/
+.DS_Store
+Thumbs.db
